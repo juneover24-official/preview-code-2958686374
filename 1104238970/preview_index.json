@@ -1,7 +1,7 @@
 {
   "qq_number": "2958686374",
   "group_number": "1104238970",
-  "updated_at": "2026-11-28T14:07:28+00:00",
+  "updated_at": "2026-11-28T14:07:50+00:00",
   "skins": [
     {
       "name": "吐司の逛超市",
@@ -72,6 +72,13 @@
       "thumb": "吐司の薄巧乐队27.bdi_py_26_light_thumb.png",
       "full": "吐司の薄巧乐队27.bdi_py_26_light_thumb.png",
       "file_id": "eb99d1f5dfb6e37f12a45344118b97ee"
+    },
+    {
+      "name": "吐司の糖果铺子",
+      "file": "吐司の糖果铺子27.bdi",
+      "thumb": "吐司の糖果铺子27.bdi_py_26_light_thumb.png",
+      "full": "吐司の糖果铺子27.bdi_py_26_light_thumb.png",
+      "file_id": "2e8e21ab5d319c5e65c4d0cfd610a95f"
     }
   ]
 }
