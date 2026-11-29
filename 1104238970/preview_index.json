@@ -1,7 +1,7 @@
 {
   "qq_number": "2958686374",
   "group_number": "1104238970",
-  "updated_at": "2026-11-29T09:22:00+00:00",
+  "updated_at": "2026-11-29T10:31:46+00:00",
   "skins": [
     {
       "name": "吐司の逛超市",
@@ -86,6 +86,13 @@
       "thumb": "吐司の奶油可可有.bdi_py_26_light_thumb.png",
       "full": "吐司の奶油可可有.bdi_py_26_light_thumb.png",
       "file_id": "8ecd031d9980623ea1b0586612a36732"
+    },
+    {
+      "name": "吐司了早餐吃什么",
+      "file": "吐司の早餐吃什么橙27.bdi",
+      "thumb": "吐司の早餐吃什么橙27.bdi_py_26_light_thumb.png",
+      "full": "吐司の早餐吃什么橙27.bdi_py_26_light_thumb.png",
+      "file_id": "5afabfed818af9b68bd8820e5b7e96fd"
     }
   ]
 }
