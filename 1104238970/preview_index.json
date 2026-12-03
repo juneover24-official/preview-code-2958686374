@@ -1,7 +1,7 @@
 {
   "qq_number": "2958686374",
   "group_number": "1104238970",
-  "updated_at": "2026-12-03T04:28:49+00:00",
+  "updated_at": "2026-12-03T04:32:30+00:00",
   "skins": [
     {
       "name": "吐司の逛超市",
@@ -254,6 +254,13 @@
       "thumb": "吐司の奶油可可27有.bdi_py_26_light_thumb.png",
       "full": "吐司の奶油可可27有.bdi_py_26_light_thumb.png",
       "file_id": "0467f340f2cc1d1905c30e87a70f393c"
+    },
+    {
+      "name": "吐司の大约在冬季",
+      "file": "吐司の大约在冬季全彩.bds",
+      "thumb": "吐司の大约在冬季全彩.bds_py_26_light_thumb.png",
+      "full": "吐司の大约在冬季全彩.bds_py_26_light_thumb.png",
+      "file_id": "53223bf88d3f6415d5ef0921fe071d7a"
     }
   ]
 }
