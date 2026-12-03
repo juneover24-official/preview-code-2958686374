@@ -1,7 +1,7 @@
 {
   "qq_number": "2958686374",
   "group_number": "1104238970",
-  "updated_at": "2026-12-03T01:10:24+00:00",
+  "updated_at": "2026-12-03T01:11:03+00:00",
   "skins": [
     {
       "name": "吐司の逛超市",
@@ -138,17 +138,17 @@
     },
     {
       "name": "吐司の白草莓麻薯",
-      "file": "吐司の白草莓麻薯脆.bdi",
-      "thumb": "吐司の白草莓麻薯脆.bdi_py_26_light_thumb.png",
-      "full": "吐司の白草莓麻薯脆.bdi_py_26_light_thumb.png",
-      "file_id": "16cef19237c6e32d07b69b11141e6a43"
-    },
-    {
-      "name": "吐司の白草莓麻薯",
       "file": "吐司の白草莓麻薯闷.bdi",
       "thumb": "吐司の白草莓麻薯闷.bdi_py_26_light_thumb.png",
       "full": "吐司の白草莓麻薯闷.bdi_py_26_light_thumb.png",
       "file_id": "7961756c0959d2a1c0ff3e3200de82c7"
+    },
+    {
+      "name": "吐司の白草莓麻薯",
+      "file": "吐司の白草莓麻薯脆.bdi",
+      "thumb": "吐司の白草莓麻薯脆.bdi_py_26_light_thumb.png",
+      "full": "吐司の白草莓麻薯脆.bdi_py_26_light_thumb.png",
+      "file_id": "16cef19237c6e32d07b69b11141e6a43"
     }
   ]
 }
