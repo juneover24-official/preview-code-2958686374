@@ -1,7 +1,7 @@
 {
   "qq_number": "2958686374",
   "group_number": "1022187928",
-  "updated_at": "2026-12-11T01:22:26+00:00",
+  "updated_at": "2026-12-11T02:41:15+00:00",
   "skins": [
     {
       "name": "吐司の春日花",
@@ -16,6 +16,13 @@
       "thumb": "吐司の春日花闷闷.bdi_py_26_light_thumb.png",
       "full": "吐司の春日花闷闷.bdi_py_26_light_thumb.png",
       "file_id": "c4f059a474ae694985b63eda5df76405"
+    },
+    {
+      "name": "吐司の春日花",
+      "file": "吐司の春日花安卓脆脆.bds",
+      "thumb": "吐司の春日花安卓脆脆.bds_py_26_light_thumb.png",
+      "full": "吐司の春日花安卓脆脆.bds_py_26_light_thumb.png",
+      "file_id": "1c86da380ea7ced57cf8267809bc97f9"
     }
   ]
 }
