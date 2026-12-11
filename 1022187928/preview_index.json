@@ -1,21 +1,21 @@
 {
   "qq_number": "2958686374",
   "group_number": "1022187928",
-  "updated_at": "2026-12-11T01:21:42+00:00",
+  "updated_at": "2026-12-11T01:22:26+00:00",
   "skins": [
-    {
-      "name": "吐司の春日花",
-      "file": "吐司の春日花闷闷.bdi",
-      "thumb": "吐司の春日花闷闷.bdi_py_26_light_thumb.png",
-      "full": "吐司の春日花闷闷.bdi_py_26_light_thumb.png",
-      "file_id": "c4f059a474ae694985b63eda5df76405"
-    },
     {
       "name": "吐司の春日花",
       "file": "吐司の春日花脆脆.bdi",
       "thumb": "吐司の春日花脆脆.bdi_py_26_light_thumb.png",
       "full": "吐司の春日花脆脆.bdi_py_26_light_thumb.png",
       "file_id": "96261632b1787736e681a97eca6b74c2"
+    },
+    {
+      "name": "吐司の春日花",
+      "file": "吐司の春日花闷闷.bdi",
+      "thumb": "吐司の春日花闷闷.bdi_py_26_light_thumb.png",
+      "full": "吐司の春日花闷闷.bdi_py_26_light_thumb.png",
+      "file_id": "c4f059a474ae694985b63eda5df76405"
     }
   ]
 }
