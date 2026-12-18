@@ -1,7 +1,7 @@
 {
   "qq_number": "2958686374",
   "group_number": "1022187928",
-  "updated_at": "2026-12-18T03:24:55+00:00",
+  "updated_at": "2026-12-18T03:25:19+00:00",
   "skins": [
     {
       "name": "吐司の春日花",
@@ -72,6 +72,13 @@
       "thumb": "吐司の小小美食家安卓脆.bds_py_26_light_thumb.png",
       "full": "吐司の小小美食家安卓脆.bds_py_26_light_thumb.png",
       "file_id": "7df5408cbdc3436445471c196a8dffc8"
+    },
+    {
+      "name": "吐司の小小美食家",
+      "file": "吐司の小小美食家闷.bdi",
+      "thumb": "吐司の小小美食家闷.bdi_py_26_light_thumb.png",
+      "full": "吐司の小小美食家闷.bdi_py_26_light_thumb.png",
+      "file_id": "6815fe075916d24551b15016ae11a91c"
     }
   ]
 }
