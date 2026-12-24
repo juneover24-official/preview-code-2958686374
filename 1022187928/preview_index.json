@@ -1,7 +1,7 @@
 {
   "qq_number": "2958686374",
   "group_number": "1022187928",
-  "updated_at": "2026-12-24T03:12:40+00:00",
+  "updated_at": "2026-12-24T03:13:17+00:00",
   "skins": [
     {
       "name": "吐司の春日花",
@@ -93,6 +93,13 @@
       "thumb": "吐司の抹茶芭菲杯闷闷.bdi_py_26_light_thumb.png",
       "full": "吐司の抹茶芭菲杯闷闷.bdi_py_26_light_thumb.png",
       "file_id": "8c8c5077b999a4de3cfdcf04631cde3d"
+    },
+    {
+      "name": "吐司の抹茶芭菲杯",
+      "file": "吐司の抹茶芭菲杯脆脆.bdi",
+      "thumb": "吐司の抹茶芭菲杯脆脆.bdi_py_26_light_thumb.png",
+      "full": "吐司の抹茶芭菲杯脆脆.bdi_py_26_light_thumb.png",
+      "file_id": "c77972ddce51f04e05b35526847ff2b8"
     }
   ]
 }
