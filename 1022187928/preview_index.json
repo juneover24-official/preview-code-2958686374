@@ -1,7 +1,7 @@
 {
   "qq_number": "2958686374",
   "group_number": "1022187928",
-  "updated_at": "2026-12-28T04:31:30+00:00",
+  "updated_at": "2026-12-28T04:32:09+00:00",
   "skins": [
     {
       "name": "吐司の春日花",
@@ -103,17 +103,17 @@
     },
     {
       "name": "吐司の甜点",
-      "file": "吐司の甜点闷.bdi",
-      "thumb": "吐司の甜点闷.bdi_py_26_light_thumb.png",
-      "full": "吐司の甜点闷.bdi_py_26_light_thumb.png",
-      "file_id": "ae0600526a553cde2d42cba8985fa822"
-    },
-    {
-      "name": "吐司の甜点",
       "file": "吐司の甜点脆.bdi",
       "thumb": "吐司の甜点脆.bdi_py_26_light_thumb.png",
       "full": "吐司の甜点脆.bdi_py_26_light_thumb.png",
       "file_id": "860fa8a834efec8659daf038f9887f6b"
+    },
+    {
+      "name": "吐司の甜点",
+      "file": "吐司の甜点闷.bdi",
+      "thumb": "吐司の甜点闷.bdi_py_26_light_thumb.png",
+      "full": "吐司の甜点闷.bdi_py_26_light_thumb.png",
+      "file_id": "ae0600526a553cde2d42cba8985fa822"
     }
   ]
 }
