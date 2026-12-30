@@ -1,7 +1,7 @@
 {
   "qq_number": "2958686374",
   "group_number": "1022187928",
-  "updated_at": "2026-12-30T04:59:30+00:00",
+  "updated_at": "2026-12-30T04:59:34+00:00",
   "skins": [
     {
       "name": "吐司の春日花",
@@ -117,17 +117,17 @@
     },
     {
       "name": "吐司の冬日萌鼠",
-      "file": "吐司の冬日萌鼠闷.bdi",
-      "thumb": "吐司の冬日萌鼠闷.bdi_py_26_light_thumb.png",
-      "full": "吐司の冬日萌鼠闷.bdi_py_26_light_thumb.png",
-      "file_id": "be429bb419b5b7e676971c11353475b9"
-    },
-    {
-      "name": "吐司の冬日萌鼠",
       "file": "吐司の冬日萌鼠脆.bdi",
       "thumb": "吐司の冬日萌鼠脆.bdi_py_26_light_thumb.png",
       "full": "吐司の冬日萌鼠脆.bdi_py_26_light_thumb.png",
       "file_id": "495c232726e6a29db6cb6800f49f0d6d"
+    },
+    {
+      "name": "吐司の冬日萌鼠",
+      "file": "吐司の冬日萌鼠闷.bdi",
+      "thumb": "吐司の冬日萌鼠闷.bdi_py_26_light_thumb.png",
+      "full": "吐司の冬日萌鼠闷.bdi_py_26_light_thumb.png",
+      "file_id": "be429bb419b5b7e676971c11353475b9"
     }
   ]
 }
